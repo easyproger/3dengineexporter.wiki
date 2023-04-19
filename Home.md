@@ -1,1 +1,1 @@
-3d max C++ exporter + skeletal animation via quaternions 
+3ds max C++ exporter + skeletal animation via quaternions 
